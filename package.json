@@ -57,7 +57,7 @@
     "angular-eslint": "22.8.0",
     "commit-and-tag-version": "13.6.0",
     "eslint": "10.17.0",
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "playwright": "1.66.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0",
