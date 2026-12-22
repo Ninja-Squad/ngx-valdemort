@@ -58,7 +58,7 @@
     "commit-and-tag-version": "13.6.1",
     "eslint": "10.17.0",
     "oxfmt": "0.83.0",
-    "playwright": "1.66.0",
+    "playwright": "1.66.1",
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
     "vitest": "5.1.2"
