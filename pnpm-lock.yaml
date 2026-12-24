@@ -106,8 +106,8 @@ importers:
         specifier: 22.8.0
         version: 22.8.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript-eslint@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(typescript@6.0.3)
       commit-and-tag-version:
-        specifier: 13.6.1
-        version: 13.6.1(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
+        specifier: 13.6.2
+        version: 13.6.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       eslint:
         specifier: 10.17.0
         version: 10.17.0(supports-color@8.1.1)
@@ -2255,8 +2255,8 @@ packages:
     resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
     engines: {node: '>=22.12.0'}
 
-  commit-and-tag-version@13.6.1:
-    resolution: {integrity: sha512-se4gp6oygwrfWCjHUCbpeoUfcWchKh8/54h5ooXs/3V4MTgXeFnEOIuvilcUMp/bv3kVIkr3mclgt2/9AKVZHg==}
+  commit-and-tag-version@13.6.2:
+    resolution: {integrity: sha512-reOlFh4BIeCtbrnJe1+3u5/6+jm03M91e7X/YVnRKWV/2g91JobPCIFttClElQo0dgkcH0BSe3HPHl19v9xOiQ==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -6003,7 +6003,7 @@ snapshots:
 
   commander@15.1.0: {}
 
-  commit-and-tag-version@13.6.1(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4):
+  commit-and-tag-version@13.6.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4):
     dependencies:
       '@conventional-changelog/git-client': 3.2.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       '@conventional-changelog/template': 1.4.1
